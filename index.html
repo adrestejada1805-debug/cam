@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cami </title>
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <!-- Pantalla de inicio con lluvia de corazones -->
+    <div id="heartRain" class="screen active">
+        <div class="title-container">
+            <h1 class="pixel-title">💕 Hola Cami 💕</h1>
+            <p class="pixel-subtitle">Presiona cualquier tecla para comenzar...</p>
+        </div>
+        <canvas id="heartCanvas"></canvas>
+    </div>
+
+<!-- Animación del yorkie corriendo -->
+<div id="yorkieScene" class="screen">
+    <div class="game-container">
+        
+        <!-- Mensaje en el cielo -->
+        <div class="sky-message">
+            🐺 Un momento por favor ..... Tommy cruzando 🐺
+        </div>
+
+        <div class="yorkie-wrapper">
+            <div class="yorkie" id="yorkie">
+                <div class="ear left"></div>
+                <div class="ear right"></div>
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="nose"></div>
+                <div class="leg front-left"></div>
+                <div class="leg front-right"></div>
+                <div class="leg back-left"></div>
+                <div class="leg back-right"></div>
+                <div class="tail"></div>
+            </div>
+            <div class="ground"></div>
+        </div>
+
+        <div class="clouds">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+
+    </div>
+</div>
+
+    <!-- Pantalla de pregunta -->
+    <div id="questionScreen" class="screen">
+        <div class="question-container">
+            <div class="question-box">
+                <h2 class="question-text">¿Quieres salir conmigo en San Valentin por unas hamburguesas?</h2>        
+                <div class="buttons-container">
+                    <button id="yesBtn" class="game-btn yes-btn">SÍ</button>
+                    <button id="noBtn" class="game-btn no-btn">NO</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de respuesta positiva -->
+    <div id="successScreen" class="screen">
+        <div class="success-container">
+            <div class="success-box">
+                <h2 class="success-title">¡Sabia que ibas a decir que si! 💕</h2>
+                <p class="success-message">Eres la mejor persona del mundo.</p>
+                <p class="success-message"> PD. Estabas preciosa hoy 🌸 (todos los dias del año) </p>
+                <div class="hearts-celebration">
+                    <span class="heart-emoji">🌸</span>
+                    <span class="heart-emoji">💖</span>
+                    <span class="heart-emoji">🌺</span>
+                    <span class="heart-emoji">💞</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
